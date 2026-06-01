@@ -11,14 +11,7 @@ When we make predictions about the future, uncertainty increases as we look furt
 
 Let's start with a practical example using ARIMA models, which provide built-in confidence interval calculations.
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
